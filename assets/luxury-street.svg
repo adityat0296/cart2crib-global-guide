@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 480">
+  <rect width="1400" height="480" fill="#C5C4C2"/>
+  <path d="M0 40h300v310H0Zm302-36h340v346H302Zm346 36h344v310H648Zm346-40h406v354H994Z" fill="#FDFDFD"/>
+  <path d="M20 65h260v211H20zm304-37h296v260H324zm348 37h296v211H672zm346-37h354v270h-354Z" fill="#C5C4C2"/>
+  <path d="M44 98h212v162H44Z" fill="#59432D"/><path d="M335 74h272v180H335Z" fill="#0A0C0E"/><path d="M691 98h255v162H691Z" fill="#59432D"/><path d="M1037 78h306v189h-306Z" fill="#0A0C0E"/>
+  <path d="M60 116h180v128H60Zm291-25h239v146H351Zm357 25h219v128H708Zm298-24h264v153h-264Z" fill="#FDFDFD"/>
+  <path d="M0 350h1400v130H0Z" fill="#0A0C0E"/>
+  <path d="M0 407h1400" stroke="#59432D" stroke-width="4"/>
+  <path d="M0 358h1400" stroke="#FDFDFD" stroke-width="7"/>
+  <g fill="#59432D"><path d="M85 148h128v95H85Z"/><path d="M378 113h181v116H378Z"/><path d="M739 151h158v91H739Z"/><path d="M1058 122h222v122h-222Z"/></g>
+  <text x="150" y="207" text-anchor="middle" fill="#FDFDFD" font-family="Georgia,serif" font-size="24">TOKYO</text>
+  <text x="468" y="183" text-anchor="middle" fill="#FDFDFD" font-family="Georgia,serif" font-size="25">PARIS</text>
+  <text x="818" y="207" text-anchor="middle" fill="#FDFDFD" font-family="Georgia,serif" font-size="23">DUBAI</text>
+  <text x="1169" y="194" text-anchor="middle" fill="#FDFDFD" font-family="Georgia,serif" font-size="23">NEW YORK</text>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(302 277)"><circle cy="16" r="14" fill="#FDFDFD"/><path d="M-14 15q1-23 27-16l3 22-12-5-7-9-5 10Z" fill="#0A0C0E"/><path d="M-16 40q16-10 32 0l9 69h-50Z" fill="#59432D"/><path d="m-11 46-19 40m44-40 20 39" fill="none" stroke="#FDFDFD" stroke-width="9"/><path d="m-10 109-15 47m30-47 16 48" fill="none" stroke="#0A0C0E" stroke-width="12"/><path d="m-25 156-9 5m40-4 9 5" fill="none" stroke="#FDFDFD" stroke-width="7"/></g>
+    <g transform="translate(633 281) scale(.93)"><circle cy="16" r="14" fill="#FDFDFD"/><path d="M-14 15q1-23 27-16l3 22-12-5-7-9-5 10Z" fill="#59432D"/><path d="M-16 40q16-10 32 0l9 69h-50Z" fill="#FDFDFD" stroke="#59432D" stroke-width="2"/><path d="m-11 46-19 40m44-40 20 39" fill="none" stroke="#59432D" stroke-width="9"/><path d="m-10 109-15 47m30-47 16 48" fill="none" stroke="#0A0C0E" stroke-width="12"/><path d="m-25 156-9 5m40-4 9 5" fill="none" stroke="#FDFDFD" stroke-width="7"/></g>
+    <g transform="translate(932 280) scale(.86)"><circle cy="16" r="14" fill="#FDFDFD"/><path d="M-14 15q1-23 27-16l3 22-12-5-7-9-5 10Z" fill="#0A0C0E"/><path d="M-16 40q16-10 32 0l9 69h-50Z" fill="#59432D"/><path d="m-11 46-19 40m44-40 20 39" fill="none" stroke="#FDFDFD" stroke-width="9"/><path d="m-10 109-15 47m30-47 16 48" fill="none" stroke="#0A0C0E" stroke-width="12"/><path d="m-25 156-9 5m40-4 9 5" fill="none" stroke="#FDFDFD" stroke-width="7"/></g>
+  </g>
+</svg>

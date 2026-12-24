@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <rect width="600" height="420" fill="#C5C4C2"/>
+  <ellipse cx="300" cy="344" rx="198" ry="22" fill="#59432D" opacity=".2"/>
+  <rect x="131" y="231" width="145" height="98" rx="8" fill="#FDFDFD"/>
+  <rect x="151" y="210" width="105" height="30" fill="#59432D"/>
+  <path d="M154 278h99" stroke="#C5C4C2" stroke-width="3"/>
+  <rect x="329" y="121" width="116" height="207" rx="18" fill="#59432D"/>
+  <rect x="356" y="91" width="62" height="38" rx="5" fill="#0A0C0E"/>
+  <rect x="348" y="169" width="78" height="102" fill="#FDFDFD"/>
+  <path d="M361 194h52M361 205h42M361 231h52" stroke="#C5C4C2" stroke-width="3"/>
+  <text x="387" y="250" text-anchor="middle" fill="#59432D" font-family="Georgia,serif" font-size="13">SEOUL</text>
+</svg>

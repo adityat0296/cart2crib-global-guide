@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <rect width="600" height="420" fill="#C5C4C2"/>
+  <ellipse cx="300" cy="350" rx="170" ry="20" fill="#59432D" opacity=".22"/>
+  <path d="M262 145h76v30h36v138c0 15-12 27-27 27h-94c-15 0-27-12-27-27V175h36Z" fill="#59432D"/>
+  <rect x="272" y="111" width="56" height="37" fill="#0A0C0E"/>
+  <rect x="243" y="198" width="114" height="88" fill="#FDFDFD"/>
+  <path d="M260 216h80" stroke="#C5C4C2" stroke-width="3"/>
+  <text x="300" y="250" text-anchor="middle" fill="#59432D" font-family="Georgia,serif" font-size="16">OUD</text>
+  <text x="300" y="270" text-anchor="middle" fill="#59432D" font-family="Arial,sans-serif" font-size="8" letter-spacing="3">DUBAI</text>
+</svg>
