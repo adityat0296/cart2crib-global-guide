@@ -6,7 +6,7 @@ A static, responsive website for discovering third-party shops and popular finds
 
 - `index.html` — Cart2Crib courier storefront and delivery-request form.
 - `city-guide.html` — Global city and shopping guide.
-- `luxury.html` — Luxury Reserve edition, with destination search and import/export controls.
+- `luxury.html` — Luxury Reserve edition, with a shopping storyline, destination search, and an interactive state-by-state India export guide.
 
 ## Preview locally
 
