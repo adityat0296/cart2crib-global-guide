@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12372a" />
+    <title>Cart2Crib — Your finds, delivered</title>
+    <meta
+      name="description"
+      content="Discover products from trusted stores and request delivery to your door with Cart2Crib."
+    />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="nav-wrap">
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="brand" href="#" aria-label="Cart2Crib home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M7 8h18l-2 12H9L7 8Zm3 16a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm11 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM5 4h3l1 3h17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span>Cart2Crib</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <div class="nav-links" id="nav-links">
+          <a href="#shop">Shop</a>
+          <a href="#how">How it works</a>
+          <a href="#partners">Partners</a>
+        </div>
+        <button class="delivery-btn" type="button" data-open-request>
+          <span class="status-dot"></span>
+          Request a delivery
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-grid shell">
+          <div class="hero-copy">
+            <div class="eyebrow"><span></span> Shop smarter, deliver easier</div>
+            <h1>Find it online.<br /><em>We bring it home.</em></h1>
+            <p>Discover great products from trusted stores, then let Cart2Crib handle pickup and delivery to your doorstep.</p>
+            <div class="hero-actions">
+              <a class="primary-btn" href="#shop">Explore products <span>→</span></a>
+              <button class="text-btn" type="button" data-open-request>Request your own item</button>
+            </div>
+            <div class="proof">
+              <div class="avatars" aria-hidden="true">
+                <span>AM</span><span>JO</span><span>SK</span><span>+</span>
+              </div>
+              <div><strong>4.9 <span class="stars">★★★★★</span></strong><small>from happy customers</small></div>
+            </div>
+          </div>
+          <div class="hero-visual" aria-label="Courier delivering packages">
+            <div class="arch"></div>
+            <img
+              src="./assets/hero.svg"
+              alt="Courier carrying a delivery box"
+            />
+            <div class="floating-card card-route">
+              <span class="route-icon">⌖</span>
+              <div><small>Current route</small><strong>Arriving in 24 min</strong></div>
+            </div>
+            <div class="floating-card card-safe">
+              <span class="safe-icon">✓</span>
+              <div><small>Delivery status</small><strong>Safe &amp; secure</strong></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="store-strip shell" id="partners" aria-label="Partner stores">
+        <span>Shop from trusted partners</span>
+        <div class="store-names">
+          <strong>Nord</strong>
+          <strong class="serif">Maison</strong>
+          <strong>URBAN<span>OUTLET</span></strong>
+          <strong class="serif">The Market</strong>
+          <strong>LOFT+CO</strong>
+        </div>
+      </section>
+
+      <section class="shop shell" id="shop">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow"><span></span> Curated for you</div>
+            <h2>Popular picks</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filter products">
+            <button class="filter active" type="button" data-category="all">All</button>
+            <button class="filter" type="button" data-category="home">Home</button>
+            <button class="filter" type="button" data-category="fashion">Fashion</button>
+            <button class="filter" type="button" data-category="electronics">Tech</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <article class="product-card" data-category="home">
+            <div class="product-image">
+              <span class="badge">Bestseller</span>
+              <button class="heart" type="button" aria-label="Save Lounge chair">♡</button>
+              <img src="./assets/chair.svg" alt="Cream lounge chair" />
+            </div>
+            <div class="product-info">
+              <div><small>Maison Living</small><h3>Sculpted Lounge Chair</h3></div>
+              <button class="add-btn" type="button" data-product="Sculpted Lounge Chair" aria-label="Request delivery for Sculpted Lounge Chair">+</button>
+            </div>
+            <div class="product-meta"><strong>$480</strong><span>Free pickup</span></div>
+          </article>
+
+          <article class="product-card" data-category="electronics">
+            <div class="product-image">
+              <span class="badge mint">New</span>
+              <button class="heart" type="button" aria-label="Save Studio headphones">♡</button>
+              <img src="./assets/headphones.svg" alt="Beige wireless headphones" />
+            </div>
+            <div class="product-info">
+              <div><small>Nord Audio</small><h3>Studio Wireless Headphones</h3></div>
+              <button class="add-btn" type="button" data-product="Studio Wireless Headphones" aria-label="Request delivery for Studio Wireless Headphones">+</button>
+            </div>
+            <div class="product-meta"><strong>$189</strong><span>Same-day pickup</span></div>
+          </article>
+
+          <article class="product-card" data-category="fashion">
+            <div class="product-image">
+              <button class="heart" type="button" aria-label="Save Everyday tote">♡</button>
+              <img src="./assets/bag.svg" alt="Brown everyday backpack" />
+            </div>
+            <div class="product-info">
+              <div><small>URBAN OUTLET</small><h3>Everyday Carry Bag</h3></div>
+              <button class="add-btn" type="button" data-product="Everyday Carry Bag" aria-label="Request delivery for Everyday Carry Bag">+</button>
+            </div>
+            <div class="product-meta"><strong>$96</strong><span>Free pickup</span></div>
+          </article>
+
+          <article class="product-card" data-category="home">
+            <div class="product-image">
+              <span class="badge">Limited</span>
+              <button class="heart" type="button" aria-label="Save Ceramic set">♡</button>
+              <img src="./assets/ceramic.svg" alt="Handcrafted ceramic cups" />
+            </div>
+            <div class="product-info">
+              <div><small>The Market</small><h3>Handmade Ceramic Set</h3></div>
+              <button class="add-btn" type="button" data-product="Handmade Ceramic Set" aria-label="Request delivery for Handmade Ceramic Set">+</button>
+            </div>
+            <div class="product-meta"><strong>$68</strong><span>Same-day pickup</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="how shell" id="how">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow"><span></span> Simple as 1, 2, 3</div>
+            <h2>From store to doorstep</h2>
+          </div>
+        </div>
+        <div class="steps">
+          <article><span>01</span><div class="step-icon">⌕</div><h3>Find your item</h3><p>Browse your favorite store or send us a product link.</p></article>
+          <article><span>02</span><div class="step-icon">▣</div><h3>Tell us where</h3><p>Share pickup, delivery details, and preferred timing.</p></article>
+          <article><span>03</span><div class="step-icon">⌂</div><h3>We deliver</h3><p>Track your courier and receive it securely at your door.</p></article>
+        </div>
+      </section>
+
+      <section class="cta shell">
+        <div>
+          <div class="eyebrow light"><span></span> Your next delivery</div>
+          <h2>Found something you love?</h2>
+          <p>Send us the product link. We’ll handle the rest.</p>
+        </div>
+        <button class="cream-btn" type="button" data-open-request>Request a delivery <span>→</span></button>
+      </section>
+    </main>
+
+    <footer>
+      <div class="shell footer-inner">
+        <a class="brand" href="#"><span class="brand-mark"><svg viewBox="0 0 32 32"><path d="M7 8h18l-2 12H9L7 8Zm3 16a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm11 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM5 4h3l1 3h17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Cart2Crib</span></a>
+        <p>© 2026 Cart2Crib. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <dialog class="request-modal" id="request-modal">
+      <form method="dialog" id="request-form">
+        <button class="modal-close" value="cancel" aria-label="Close">×</button>
+        <div class="modal-heading">
+          <div class="eyebrow"><span></span> Delivery request</div>
+          <h2 id="request-heading">Where should we pick it up?</h2>
+        </div>
+        <label>Product or store link
+          <input id="product-link" type="text" placeholder="Paste a product link or name" required />
+        </label>
+        <div class="form-row">
+          <label>Pickup area
+            <input id="pickup-area" type="text" placeholder="Store or area" required />
+          </label>
+          <label>Delivery area
+            <input id="delivery-area" type="text" placeholder="Your neighborhood" required />
+          </label>
+        </div>
+        <label>Phone number
+          <input type="tel" placeholder="+1 555 000 0000" required />
+        </label>
+        <button class="primary-btn modal-submit" type="submit">Get a delivery quote <span>→</span></button>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Delivery request received</div>
+    <script src="./script.js"></script>
+  </body>
+</html>
